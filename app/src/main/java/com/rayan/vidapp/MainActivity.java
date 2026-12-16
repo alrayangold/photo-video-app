@@ -247,7 +247,7 @@ public class MainActivity extends Activity {
                         String state = st.optString("state");
                         if ("done".equals(state)) {
                             String url = st.optString("video_url", "");
-                            if (url.length() == 0) throw new Exception("no_url");
+                            if (url.length() == 0) throw new Exception(getString(R.string.upstream_empty));
                             showVideo(url);
                             return;
                         }
@@ -263,7 +263,8 @@ public class MainActivity extends Activity {
                             bar.setVisibility(View.GONE);
                             convert.setEnabled(true);
                             pick.setEnabled(true);
-                            setStatus(getString(R.string.failed) + (lastError != null && lastError.length() > 0 ? "\n" + lastError : ""), false);
+                            boolean showDetail = lastError != null && lastError.matches(".*[\u0600-\u06FF].*");
+                            setStatus(getString(R.string.failed) + (showDetail ? "\n" + lastError : ""), false);
                         }
                     });
                 }
