@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">صورة إلى فيديو</string>
+    <string name="title">صورة إلى فيديو</string>
+    <string name="subtitle">اختار صورة واضحة للوجه، واضغط تحويل، واستنى الفيديو يظهر.</string>
+    <string name="pick">اختار صورة</string>
+    <string name="convert">حوّل لفيديو</string>
+    <string name="save">حفظ الفيديو</string>
+    <string name="share">مشاركة</string>
+    <string name="preparing">بنجهز الصورة…</string>
+    <string name="ready">الصورة جاهزة، اضغط تحويل</string>
+    <string name="bad_image">مش قادر أقرا الصورة دي. جرّب صورة تانية.</string>
+    <string name="no_picker">مفيش تطبيق لاختيار الصور على الجهاز.</string>
+    <string name="uploading">بنرفع الصورة…</string>
+    <string name="processing">بنحوّل الصورة لفيديو… ده بياخد من 20 لـ 60 ثانية</string>
+    <string name="done">الفيديو جاهز ✅</string>
+    <string name="failed">مش قادر أخلص التحويل. جرّب تاني.</string>
+    <string name="timeout">الخدمة اتأخرت. جرّب تاني بعد شوية.</string>
+    <string name="saving">بنحفظ الفيديو…</string>
+    <string name="saved">اتحفظ في الأفلام/PhotoVideo ✅</string>
+    <string name="save_failed">مش قادر أحفظ الفيديو. جرّب تشاركه بدل الحفظ.</string>
+</resources>
