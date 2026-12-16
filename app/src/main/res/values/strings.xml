@@ -14,8 +14,9 @@
     <string name="uploading">بنرفع الصورة…</string>
     <string name="processing">بنحوّل الصورة لفيديو… ده بياخد من 20 لـ 60 ثانية</string>
     <string name="done">الفيديو جاهز ✅</string>
-    <string name="failed">مش قادر أخلص التحويل. جرّب تاني.</string>
-    <string name="timeout">الخدمة اتأخرت. جرّب تاني بعد شوية.</string>
+    <string name="failed">خدمة التحويل مش متاحة دلوقتي — جرّب بعد شوية.</string>
+    <string name="timeout">خدمة التحويل اتأخرت — جرّب بعد شوية.</string>
+    <string name="upstream_empty">الخدمة رجّعت رد غير مكتمل — جرّب بعد شوية.</string>
     <string name="saving">بنحفظ الفيديو…</string>
     <string name="saved">اتحفظ في الأفلام/PhotoVideo ✅</string>
     <string name="save_failed">مش قادر أحفظ الفيديو. جرّب تشاركه بدل الحفظ.</string>
